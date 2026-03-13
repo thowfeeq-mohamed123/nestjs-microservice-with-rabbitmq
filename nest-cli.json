@@ -10,6 +10,15 @@
   "monorepo": true,
   "root": "apps/nestjs-microservice",
   "projects": {
+    "database": {
+      "type": "library",
+      "root": "libs/database",
+      "entryFile": "index",
+      "sourceRoot": "libs/database/src",
+      "compilerOptions": {
+        "tsConfigPath": "libs/database/tsconfig.lib.json"
+      }
+    },
     "nestjs-microservice": {
       "type": "application",
       "root": "apps/nestjs-microservice",
